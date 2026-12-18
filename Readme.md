@@ -40,3 +40,5 @@ Pavani Malthumkar
 Medium: https://medium.com/@rithikamalthumkar1/ghostledger-building-an-ai-powered-research-investigation-workspace-597e131136b8
 
 Youtube:https://youtu.be/o4R60Ao71R8
+
+site : https://apps.mongodb-build-lab.com/ae/apps/ce86e31f-6066-4f93-8678-04f22024585d/ghostledger/
