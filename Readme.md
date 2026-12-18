@@ -35,5 +35,8 @@ Initial application generated and submitted for evaluation. Further improvements
 👩‍💻 Developer
 
 Pavani Malthumkar
+
+
 Medium: https://medium.com/@rithikamalthumkar1/ghostledger-building-an-ai-powered-research-investigation-workspace-597e131136b8
+
 Youtube:https://youtu.be/o4R60Ao71R8
